@@ -2740,6 +2740,7 @@
                     "Cave Encounter",
                     "Fishing Encounter",
                     "Grass Encounter",
+                    "Run Away Encounter",
                     "Safari Encounter",
                     "Surfing Encounter"
                 ],
@@ -3487,7 +3488,8 @@
                 "categories": [
                     "Cave Encounter",
                     "Fishing Encounter",
-                    "Grass Encounter",
+                    "Grass Encounter",                    
+                    "Run Away Encounter",
                     "Safari Encounter",
                     "Surfing Encounter"
                 ],
@@ -5761,7 +5763,8 @@
                 "categories": [
                     "Cave Encounter",
                     "Fishing Encounter",
-                    "Grass Encounter",
+                    "Grass Encounter",                    
+                    "Run Away Encounter",
                     "Safari Encounter",
                     "Surfing Encounter"
                 ],
